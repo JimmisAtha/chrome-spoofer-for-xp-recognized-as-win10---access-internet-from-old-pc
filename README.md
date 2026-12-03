@@ -1,4 +1,4 @@
-chrome 49.0 (WinXP) to chrome 158.0 (Win10) spoofer - OS recognized by webpages, as win10 with a modern browser
+chrome 49.0 (WinXP) to chrome 158.0 (Win10) spoofer - OS recognized by webpages, as win10 with a modern browser - access internet from your old unsupported pc
 
 
 
