@@ -11,7 +11,13 @@ Installation
 6. Restart Chrome.
 Important: This only changes reported browser information. Chrome 49 remains Chrome 49, including its security and compatibility limitations.
 
-The reported Chrome version is based on Google's December 1 stable release.
+The reported Chrome version is based on Google's December 1 stable release, 
+49.0.2623.112
+Google Chrome 49
+- Released: April 2016
+- Architecture: 32-bit
+- Supports Windows XP SP2/SP3
+- No longer receives security updates.
 
 
 
